@@ -55,7 +55,7 @@ public final class GuiManager implements Listener {
     public void closeFor(UUID id) { Session s = sessions.remove(id); Player p = Bukkit.getPlayer(id); if (s != null && p != null) { p.closeInventory(); } }
     public boolean hasSession(UUID id) { return sessions.containsKey(id); }
 
-    private void queue(Player p, Session s) { if (s.renderQueued) return; s.renderQueued = true; Bukkit.getScheduler().runTask(plugin, () -> { s.renderQueued = false; if (sessions.get(p.getUniqueId()) == s && p.isOnline()) render(p, s); }); }
+    private void queue(Player p, Session s) { if (s.renderQueued) return; s.renderQueued = true; Bukkit.getScheduler().runTask(plugin, (Runnable) () -> { s.renderQueued = false; if (sessions.get(p.getUniqueId()) == s && p.isOnline()) render(p, s); }); }
 
     private void render(Player p, Session s) {
         if (s.stack.isEmpty()) { sessions.remove(p.getUniqueId()); p.closeInventory(); return; }
@@ -124,7 +124,7 @@ public final class GuiManager implements Listener {
     private void handlePromptClick(InventoryClickEvent e) {
         e.setCancelled(true); if (!(e.getWhoClicked() instanceof Player p)) return;
         if (e.getRawSlot() != 2) return; Session s = sessions.get(p.getUniqueId()); if (s == null || s.prompt == null || s.promptDone) return;
-        String text = e.getView() instanceof AnvilView av ? av.getRenameText() : null;
+        String text = e.getView().getRenameText();
         if (text == null || text.isBlank()) text = s.promptInitial; if (text != null && text.equals(" ")) text = "";
         s.promptDone = true; Consumer<String> cb = s.prompt; s.prompt = null; String fin = text == null ? "" : text;
         Bukkit.getScheduler().runTask(plugin, () -> { render(p, s); try { cb.accept(fin); } catch (Exception ex) { plugin.getLogger().warning("Prompt callback failed: " + ex); } });

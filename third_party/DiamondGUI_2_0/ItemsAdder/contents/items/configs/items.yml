@@ -1,0 +1,14 @@
+info:
+  namespace: "items"
+  
+items: 
+  invisible_item: 
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: MAP
+      model_id: 1010
+      model_path: invisible_item
+      textures:
+      - "invisible_item"

@@ -1,0 +1,11 @@
+info:
+  namespace: "glyphs"
+font_images:
+  diamond_menu:
+    permission: 0
+    show_in_gui: false
+    symbol: "ᎈ"
+    suggest_in_command: false
+    path: "diamond_menu.png"
+    scale_ratio: 256
+    y_position: 31

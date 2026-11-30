@@ -1,0 +1,24 @@
+name: Build VeyrionIdentity
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21', cache: maven }
+      - name: Compile
+        run: mvn -B -ntp compile
+      - name: Run all tests
+        run: mvn -B -ntp test
+      - name: Build JAR
+        run: mvn -B -ntp -DskipTests package
+      - name: Upload artifact (only reached when compile + tests + package succeeded)
+        uses: actions/upload-artifact@v4
+        with:
+          name: VeyrionIdentity-jar
+          path: target/VeyrionIdentity-*.jar
+          if-no-files-found: error

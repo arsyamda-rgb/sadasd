@@ -1,0 +1,163 @@
+info:
+  namespace: "veyrion"
+font_images:
+  frame_main_admin:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_main_admin.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_citizen_menu:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_citizen_menu.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_register_form:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_register_form.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_race_select:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_race_select.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_applications:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_applications.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_application_detail:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_application_detail.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_residents:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_residents.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_citizen_detail:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_citizen_detail.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_edit_identity:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_edit_identity.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_revoke:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_revoke.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_name_requests:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_name_requests.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_name_request_detail:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_name_request_detail.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_history:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_history.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_appeals:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_appeals.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_appeal_detail:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_appeal_detail.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_audit:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_audit.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_confirm:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_confirm.png"
+    scale_ratio: 256
+    y_position: 31
+  frame_move_uuid:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "frame_move_uuid.png"
+    scale_ratio: 256
+    y_position: 31
+  ktp_card:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "ktp_card.png"
+    scale_ratio: 240
+    y_position: 200
+  ktp_px:
+    permission: 0
+    show_in_gui: false
+    symbol: ""
+    suggest_in_command: false
+    path: "ktp_px.png"
+    scale_ratio: 9
+    y_position: 8

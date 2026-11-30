@@ -1,0 +1,264 @@
+info:
+  namespace: "veyrion"
+
+items:
+  btn_accept:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71001
+      model_path: btn_accept
+      textures:
+      - "btn_accept"
+  btn_reject:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71002
+      model_path: btn_reject
+      textures:
+      - "btn_reject"
+  btn_back:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71003
+      model_path: btn_back
+      textures:
+      - "btn_back"
+  btn_prev:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71004
+      model_path: btn_prev
+      textures:
+      - "btn_prev"
+  btn_next:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71005
+      model_path: btn_next
+      textures:
+      - "btn_next"
+  btn_close:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71006
+      model_path: btn_close
+      textures:
+      - "btn_close"
+  btn_search:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71007
+      model_path: btn_search
+      textures:
+      - "btn_search"
+  btn_list:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71008
+      model_path: btn_list
+      textures:
+      - "btn_list"
+  btn_person:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71009
+      model_path: btn_person
+      textures:
+      - "btn_person"
+  btn_card:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71010
+      model_path: btn_card
+      textures:
+      - "btn_card"
+  btn_pending:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71011
+      model_path: btn_pending
+      textures:
+      - "btn_pending"
+  btn_edit:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71012
+      model_path: btn_edit
+      textures:
+      - "btn_edit"
+  btn_history:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71013
+      model_path: btn_history
+      textures:
+      - "btn_history"
+  btn_appeal:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71014
+      model_path: btn_appeal
+      textures:
+      - "btn_appeal"
+  btn_audit:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71015
+      model_path: btn_audit
+      textures:
+      - "btn_audit"
+  btn_revoke:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71016
+      model_path: btn_revoke
+      textures:
+      - "btn_revoke"
+  btn_perma:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71017
+      model_path: btn_perma
+      textures:
+      - "btn_perma"
+  btn_move:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71018
+      model_path: btn_move
+      textures:
+      - "btn_move"
+  btn_info:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71019
+      model_path: btn_info
+      textures:
+      - "btn_info"
+  btn_name:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71020
+      model_path: btn_name
+      textures:
+      - "btn_name"
+  btn_save:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71021
+      model_path: btn_save
+      textures:
+      - "btn_save"
+  btn_eye:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71022
+      model_path: btn_eye
+      textures:
+      - "btn_eye"
+  race_elf:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71023
+      model_path: race_elf
+      textures:
+      - "race_elf"
+  race_beast:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71024
+      model_path: race_beast
+      textures:
+      - "race_beast"
+  race_dragon:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71025
+      model_path: race_dragon
+      textures:
+      - "race_dragon"
+  race_human:
+    display_name: " "
+    permission: 0
+    resource:
+      generate: false
+      material: PAPER
+      model_id: 71026
+      model_path: race_human
+      textures:
+      - "race_human"

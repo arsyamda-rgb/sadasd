@@ -1,0 +1,6 @@
+debug: false
+check_updates: false
+gui_menus:
+  exile-diamond_menu:
+    file: exile-diamond_menu.yml
+

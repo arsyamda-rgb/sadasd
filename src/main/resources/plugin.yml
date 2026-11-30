@@ -1,0 +1,18 @@
+name: VeyrionIdentity
+version: '${project.version}'
+main: net.veyrion.identity.VeyrionIdentityPlugin
+api-version: '1.21'
+author: Veyrion
+description: Kartu Identitas Veyrion - administrasi kewargaan kerajaan.
+depend: [ItemsAdder]
+commands:
+  ki:
+    description: Administrasi Kartu Identitas Veyrion
+    usage: /ki [daftar|lihat|tunjuk|paksa|trust|untrust]
+permissions:
+  veyrionidentity.use:
+    description: Menggunakan GUI warga, /ki lihat, /ki tunjuk
+    default: true
+  veyrionidentity.admin:
+    description: Admin identitas (semua hak, kelola trusted staff, putuskan banding, pindah UUID)
+    default: op

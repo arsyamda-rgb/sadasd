@@ -1,0 +1,9 @@
+invisible_item:
+  displayname: "<white>"
+  material: MAP
+  Pack:
+    generate_model: true
+    parent_model: "item/generated"
+    textures:
+    - required/particle
+    custom_model_data: 1010

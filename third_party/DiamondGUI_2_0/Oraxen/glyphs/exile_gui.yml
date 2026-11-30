@@ -1,0 +1,5 @@
+diamond_menu:
+  texture: glyphs/diamond_menu.png
+  ascent: 31
+  height: 256
+  char: ᎈ

@@ -1,0 +1,192 @@
+menu_title: ':offset_-48:&fᎈ'
+open_command: menu
+size: 54
+items:
+  keys:
+    material: itemsadder-items:invisible_item
+    slots:
+    - 0
+    - 1
+    - 2
+    - 9
+    - 10
+    - 11
+    - 18
+    - 19
+    - 20
+    display_name: '&#f88300&lKeys'
+    lore:
+    - ''
+    - '&#d6d6d6Experience the thrill of excitement in our Keys section!'
+    - '&#d6d6d6Purchase a variety of keys to open cases'
+    - '&#d6d6d6filled with valuable items,'
+    - '&#d6d6d6rare tools and impressive cosmetic items.'
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to open the section'
+    - ''
+    left_click_commands:
+    - '[player] keys'
+    right_click_commands:
+    - '[player] keys'
+  ranks:
+    material: itemsadder-items:invisible_item
+    slots:
+    - 3
+    - 4
+    - 5
+    - 12
+    - 13
+    - 14
+    - 21
+    - 22
+    - 23
+    display_name: '&#f88300&lRanks'
+    lore:
+    - ''
+    - '&#d6d6d6Acquiring a rank will not only enhance your'
+    - '&#d6d6d6gaming experience, but will also support the'
+    - '&#d6d6d6further development and improvement of our server.'
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to open the section'
+    - ''
+    left_click_commands:
+    - '[player] ranks'
+    right_click_commands:
+    - '[player] ranks'    
+  ah:
+    material: itemsadder-items:invisible_item
+    slots:
+    - 6
+    - 7
+    - 8
+    - 15
+    - 16
+    - 17
+    - 24
+    - 25
+    - 26
+    display_name: '&#f88300&lAuction'
+    lore:
+    - ''
+    - '&#d6d6d6An area dedicated to live auctions where players'
+    - '&#d6d6d6can bid on exclusive items, blocks, and materials'
+    - '&#d6d6d6to add to their Minecraft world'
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to open the section'
+    - ''
+    left_click_commands:
+    - '[player] ah'
+    right_click_commands:
+    - '[player] ah'    
+  kits:
+    material: itemsadder-items:invisible_item
+    slots:
+    - 27
+    - 28
+    - 29
+    - 36
+    - 37
+    - 38
+    - 45
+    - 46
+    - 47
+    display_name: '&#f88300&lKits'
+    lore:
+    - ''
+    - '&#d6d6d6A collection of powerful in-game items'
+    - '&#d6d6d6available for players to get'
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to open the section'
+    - ''
+    left_click_commands:
+    - '[player] kits'
+    right_click_commands:
+    - '[player] kits'
+  warps:
+    material: itemsadder-items:invisible_item
+    slots:
+    - 33
+    - 34
+    - 35
+    - 42
+    - 43
+    - 44
+    - 51
+    - 52
+    - 53
+    display_name: '&#f88300&lWarps'
+    lore:
+    - ''
+    - '&#d6d6d6A list of predefined locations or warps, '
+    - '&#d6d6d6that players can quickly teleport to,'
+    - '&#d6d6d6exploring new areas and uncharted territories'
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to open the section'
+    - ''
+    left_click_commands:
+    - '[player] warps'
+    right_click_commands:
+    - '[player] warps'
+  rtp:
+    material: itemsadder-items:invisible_item
+    slots:
+    - 30
+    - 31
+    - 32
+    - 39
+    - 40
+    - 41
+    display_name: '&#f88300&lRandom Teleport'
+    lore:
+    - ''
+    - '&#d6d6d6A fun and exciting section that allows players'
+    - '&#d6d6d6randomly teleported to any location '
+    - '&#d6d6d6within the Minecraft world, to be adding an element of'
+    - '&#d6d6d6surprise and adventure to the gameplay'
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to open the section'
+    - ''
+    left_click_commands:
+    - '[player] rtp'
+    right_click_commands:
+    - '[player] rtp'
+  stats: 
+    material: itemsadder-items:invisible_item
+    slots:
+    - 48
+    display_name: '&#f88300&lYour Stats'
+    lore:
+    - ''
+    - '&#f88300Nickname&#d6d6d6: %player_name%'
+    - '&#f88300Ping&#d6d6d6: %player_ping% ms.'
+    - ''
+    - '&#f88300Hours played&#d6d6d6: %statistic_hours_played% h.' 
+    - '&#f88300Kills&#d6d6d6: %statistic_player_kills%'
+    - '&#f88300Deaths&#d6d6d6: %statistic_deaths%' 
+    - ''  
+  discord:
+    material: itemsadder-items:invisible_item
+    slots:
+    - 49
+    display_name: '&#f88300&lDiscord'
+    lore:
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to see link'
+    - ''
+    left_click_commands:
+    - '[close]'
+    - '[message] ENTER YOUR DISCORD LINK HERE'
+    right_click_commands:
+    - '[close]'
+    - '[message] ENTER YOUR DISCORD LINK HERE'
+  rules: 
+    material: itemsadder-items:invisible_item
+    slots:
+    - 50
+    display_name: '&#f88300&lServer rules'
+    lore:
+    - ''
+    - '&#f88300➜ &#d6d6d6Click to see server rules'
+    - ''            
+
+# 928YLYP6ONRIZ202WU8

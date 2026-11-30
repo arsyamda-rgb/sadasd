@@ -1,0 +1,19 @@
+# VeyrionIdentity configuration
+timezone: "Asia/Jakarta"          # used only for displaying times
+database:
+  file: "veyrion.db"              # SQLite (WAL) in the plugin folder
+pending-hours: 24                  # pending application / registration invite lifetime
+name-change-cooldown-days: 30      # counted from approval
+appeal-cooldown-days: 7            # after a rejected appeal
+share:
+  radius: 5                        # /ki tunjuk radius in blocks (inclusive)
+  cooldown-seconds: 10             # per player, NOT reset by closing the card
+view-request:
+  timeout-seconds: 30              # /ki lihat consent timeout
+  spam-seconds: 15                 # min gap between requests by the same player
+hud:                               # on-screen card tuning (depends on client font metrics)
+  distance: 1.15                   # blocks in front of the camera
+  card-width-blocks: 1.25          # card width in world blocks
+  fine-tune-y: 0.0                 # vertical nudge in blocks if the card looks off-centre
+itemsadder:
+  auto-install-pack: true          # copy bundled pack to plugins/ItemsAdder/contents/veyrion
